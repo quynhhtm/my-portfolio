@@ -5,7 +5,7 @@ import { translations, Locale } from "./i18n";
 
 interface LanguageContextType {
   locale: Locale;
-  t: typeof translations.vi;
+  t: (typeof translations)[Locale];
   toggleLocale: () => void;
 }
 
